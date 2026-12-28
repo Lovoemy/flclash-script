@@ -1001,7 +1001,7 @@ function createNodeGroup(name, icon, proxies) {
   const hideManualSelectGroupEnabled = ruleOptionsEnable.隐藏地区手动选择组;
 
   if (generateAutoSelectEnabled) {
-    const urlTestName = `${name}-自动选择`;
+    const urlTestName = `${name}-Smart`;
     return [
       {
         ...selectBaseOption,
